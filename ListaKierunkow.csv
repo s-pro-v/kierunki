@@ -1170,11 +1170,6 @@ Pattern Poland Sp. Z o.o.
 ul.Targowa 3
 Wroclaw
 52-326",NATIONAL,NATIONAL
-WS WROCLAW,"WS WROCLAW
-TIP Trailer Services Poland,
-Ul. Opolska 188
-Wroclaw
-52014",NATIONAL,NATIONAL
 CDG7,"CDG7
 Avenue Alain Boucher
 Senlis, Hauts-de-France,
@@ -1187,3 +1182,7 @@ BMAC,"BMAC
 Maryszewice 1A
 Wilkowice
 64115",NATIONAL,NATIONAL
+WS WROCLAW,"WS WROCLAW
+TIP Trailer Services Poland,
+Ul. Opolska 188
+Wroclaw 52014",NATIONAL,NATIONAL
